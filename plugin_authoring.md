@@ -4,7 +4,7 @@
 The plugins system for ospi has been kept as simple as possible with the intention of allowing both experienced programmers and beginners to add new features without needing to change the core code. You can experiment with new ideas without breaking the main program.
 
 ## How plugins work
-When the core ospi.py program starts up, one of the last things it does is load any files in the plugins directory that have the group permissions set to executable. This allows a plugin to be easily enabled or disabled.
+When the core ospi.py program starts up, one of the last things it does is load any files in the plugins directory that have the group permissions set to executable. The permission setting allows a plugin to be easily enabled or disabled.
 
 Plugins are able to interact with the core program by shareing variables. This is acomplished by importing one or more of the core program's modules into the plugin.
 
