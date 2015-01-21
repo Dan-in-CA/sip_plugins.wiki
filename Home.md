@@ -1,5 +1,5 @@
-# Welcome to the ospi_plugins wiki!
+# Welcome to the ospi plugins wiki!
 
-## Writhing your own plugins
+## Writing your own plugins
 
 
