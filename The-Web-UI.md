@@ -1,5 +1,5 @@
 # The integrated web interface
-OSPi uses web page technology to provide it's user interface (UI). The UI is built with [**web.py**](http://web.py.org/), one of many Python web frameworks. Web.py acts as a communication bridge between Python program code and the web pages that make up the interface.
+OSPi uses web page technology to provide it's user interface (UI). The UI is built with [**web.py**](http://webpy.org/), one of many Python web frameworks. Web.py acts as a communication bridge between Python program code and the web pages that make up the interface.
 
 ## Components of the UI
 
@@ -20,22 +20,22 @@ urls.extend([
    
     ])
 ```
-Notice that the second part always starts with **"plugins."**. Paths in ospi are relative to the OSPi directory and all plugins are located in the "plugins" subdirectory. Also important is the comma after all but the last entry in the list. **If you miss a comma you will get an error!**
+Notice that the second part always starts with **"plugins."**. Paths in ospi are relative to the OSPi directory and all plugins are located in the "plugins" sub-directory. Also important is the comma after all but the last entry in the list. **If you miss a comma you will get an error!**
 
 The first url points to a class that will launch a "settings" UI page, while the second one points to a class that will save user input to a file.
 
 
 
 ####Naming URLs####
-Names of URLs must be unique to ensure that links work as expected. You should take la look at the URLs already defined in **urls.py** and avoid duplicating them. Fortunately most of those URLs were ported from very compact micro-controller code and appear a bit cryptic at first. Keep in mind that other plugin authors will be adding new URLs also. You should use names that are easily recognized as belonging to your particulat plugin.
+Names of URLs must be unique to ensure that links work as expected. You should take la look at the URLs already defined in **urls.py** and avoid duplicating them. Fortunately most of those URLs were ported from very compact micro-controller code and appear a bit cryptic at first. Keep in mind that other plugin authors will be adding new URLs also. You should use names that are easily recognized as belonging to your particular plugin.
 
 ##Templates
-The files that define pages of the UI are located in the **templates subdirectory**. They are a special type of .html file. Web.py templates contain a mixture of Python code, HTML markup, javascript/jQuery and CSS styling. This is where things can get a really interesting.
+The files that define pages of the UI are located in the **templates sub-directory**. They are a special type of .html file. Web.py templates contain a mixture of Python code, HTML markup, JavaScript/jQuery and CSS styling. This is where things can get a really interesting.
 
 Templates are key points where the Python code of the core program is able to interact with a web page and transfer data to the JavaScript web language. They can also receive user input and send it back to the core program.
 
 ###How to Read a Template
-At first glance the code in a template file can appear daunting unless you are a seasoned web programmer. However, spending a couple of minutes looking through the file and identifying the various parts should get you up to speed qickly.
+At first glance the code in a template file can appear daunting unless you are a seasoned web programmer. However, spending a couple of minutes looking through the file and identifying the various parts should get you up to speed quickly.
 
 The **proto.html** template from the proto plugin is a good example:
 
@@ -71,7 +71,7 @@ $# This is a Python comment in a web.py template.
 See the [web.py docs](http://webpy.org/docs/0.3/templetor#introduction) for more details.
 
 **JavaScript and jQuery:**
-JavaScript is the "language of the web" it is used to add interactivity to we pages. JavaScript code is elclosed in `<script></script>` HTML tags:
+JavaScript is the "language of the web" it is used to add interactivity to we pages. JavaScript code is enclosed in `<script></script>` HTML tags:
 ```
 <script>
     // Initialize behaviors
@@ -96,7 +96,7 @@ Can you spot the embedded Python code?
 
 Notice the comment on the second line in the example above.
 ```
-// This is a javaScript comment.
+// This is a JavaScript comment.
 
 ```
 
