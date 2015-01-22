@@ -125,7 +125,7 @@ If you thought the leading $ symbol indicates Python code embedded in the HTML, 
 Those are actually instances of a Python function named **"_()"**. It comes from the **gettext** module of the Python standard library and is used to enable translation of the text on the UI pages into different languages. The English text inside the parens can be replaced with text of another language when the ospi program is running.
 
 #Documentation files
-You can include documentation for your plugin as regular html files. They are kept in the **static/docs/plugins** directory. See the **proto plugin** and **proto-docs.html** in the directory indicated for an example.
+You can include documentation for your plugin as a regular HTML file(s). They are kept in the **static/docs/plugins** directory. See the **proto plugin** and **proto-docs.html** in the directory indicated for an example.
 #webpages.py
 This file in the main OSPi directory contains the classes pointed to by most of the URLs in core program.
 #base.html
