@@ -71,7 +71,7 @@ $# This is a Python comment in a web.py template.
 See the [web.py docs](http://webpy.org/docs/0.3/templetor#introduction) for more details.
 
 **JavaScript and jQuery:**
-JavaScript is the "language of the web" it is used to add interactivity to we pages. JavaScript code is enclosed in `<script></script>` HTML tags:
+JavaScript is the "language of the web" it is used to add interactivity to web pages. JavaScript code is enclosed in `<script></script>` HTML tags:
 ```
 <script>
     // Initialize behaviors
