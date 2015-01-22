@@ -15,7 +15,7 @@ There is a simple one-line statement near the start of a plugin's code that caus
 ## Parts of a plugin
 A plugin is basically a python program that can interact with, or run in parallel with, the main ospi.py program. It can include files of various types which provide features such as:
 - A settings and data display page (web.py template)
-- User documentation (html pag(s))
+- User documentation (HTML page(s))
 - A configuration file for storing settings persistently (json file)
 - A "manifest" file which lists each file of the plugin along with a destination path for installation and brief description of the plugin.
 
