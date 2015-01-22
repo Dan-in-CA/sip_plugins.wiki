@@ -37,7 +37,7 @@ Templates are key points where the Python code of the core program is able to in
 ###How to Read a Template
 At first glance the code in a template file can appear daunting unless you are a seasoned web programmer. However, spending a couple of minutes looking through the file and identifying the various parts should get you up to speed quickly.
 
-The **proto.html** template from the proto plugin is a good example:
+The **proto.html** template from the proto plugin is a good example.
 
 This must be the first line of a template:
 
