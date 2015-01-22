@@ -27,7 +27,7 @@ The first url points to a class that will launch a "settings" UI page, while the
 
 
 ####Naming URLs####
-Names of URLs must be unique to ensure that links work as expected. You should take la look at the URLs already defined in **urls.py** and avoid duplicating them. Fortunately most of those URLs were ported from very compact micro-controller code and appear a bit cryptic at first. Keep in mind that other plugin authors will be adding new URLs also. You should use names that are easily recognized as belonging to your particular plugin.
+Names of URLs must be unique to ensure that links work as expected. You should take a look at the URLs already defined in **urls.py** and avoid duplicating them. Fortunately most of those URLs were ported from very compact micro-controller code and appear a bit cryptic at first. Keep in mind that other plugin authors will be adding new URLs also. You should use names that are easily recognized as belonging to your particular plugin.
 
 ##Templates
 The files that define pages of the UI are located in the **templates sub-directory**. They are a special type of .html file. Web.py templates contain a mixture of Python code, HTML markup, JavaScript/jQuery and CSS styling. This is where things can get a really interesting.
