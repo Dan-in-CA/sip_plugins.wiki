@@ -1,5 +1,5 @@
 # The integrated web interface
-OSPi uses web page technology to provide it's user interface (UI). The UI is built with [**web.py**](http://webpy.org/), one of many Python web frameworks. Web.py acts as a communication bridge between Python program code and the web pages that make up the interface.
+OSPi uses web page technology to provide its user interface (UI). The UI is built with [**web.py**](http://webpy.org/), one of many Python web frameworks. Web.py acts as a communication bridge between Python program code and the web pages that make up the interface.
 
 ## Components of the UI
 
