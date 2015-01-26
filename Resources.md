@@ -16,7 +16,7 @@ These are some resources that have been found useful during development of the O
 Google of course!  
 A good way to search is to start your search term with the language you have a question about followed by what you want to accomplish. For example `Python add to dictionary`. Look for recent posts in StackOveflow for some good advice.
 
-## Web.py
+##Web.py
 The Python web framework that the OSPi integrated UI is built on. It was started by [Arron Swartz](http://en.wikipedia.org/wiki/Aaron_Swartz) who was committed to the free exchange  of knowledge. Web.py is in the public domain and is included as part of the OSPi distribution.  
 [web.py](http://webpy.org/)
 
@@ -28,12 +28,12 @@ The Python web framework that the OSPi integrated UI is built on. It was started
 [JQuery Turorials](http://www.w3schools.com/jquery/default.asp)
 - jQuery learning center:  
 [How jQuery Works](http://learn.jquery.com/about-jquery/how-jquery-works/)  
-##HTML
+## HTML
 - Easy tutorials:  
 [W3Schools](http://www.w3schools.com/htmL/)  
 - Tutorials and Reference:  
 [Mozilla Developer Network](http://learn.jquery.com/about-jquery/how-jquery-works/)  
-##Development Tools
+## Development Tools
 ### Python
 - idle:  
 The basic cross platform Python IDE included with Python.
