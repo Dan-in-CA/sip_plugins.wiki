@@ -2,7 +2,7 @@
 These are some resources that have been found useful during development of the OSPi project.
 --------
 ##Python Language
-- Easy ingroductory tutorials:
+- Easy introductory tutorials:
 [Tutorialspoint](http://www.tutorialspoint.com/python/python_overview.htm)
 - A more in-depth Python course for beginners:  
 [Python-course.eu](http://www.python-course.eu/course.php)
@@ -10,14 +10,14 @@ These are some resources that have been found useful during development of the O
 [Python Module of the Week](http://pymotw.com/2/index.html)
 - Coding style:  
 [Code like a Pythonista](http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html)
-- Official Python documantation
+- Official Python documentation
 [Python 2.7.9 documentation](https://docs.python.org/2/)
 - How do I...  
 Google of course!  
-A good way to search is to start your serch term with the language you have a question about followed by what you want to acomplish. For example `Python add to dictionary`. Look for recent posts in StackOveflow for some good advice.
+A good way to search is to start your search term with the language you have a question about followed by what you want to accomplish. For example `Python add to dictionary`. Look for recent posts in StackOveflow for some good advice.
 
 ## Web.py
-The Python web framework that the OSPi integrated UI is built on. It was started by [Arron Swartz](http://en.wikipedia.org/wiki/Aaron_Swartz) who was commited to the free exchange  of knowledge. Web.py is in the public domain and is included as part of the OSPi distribution.  
+The Python web framework that the OSPi integrated UI is built on. It was started by [Arron Swartz](http://en.wikipedia.org/wiki/Aaron_Swartz) who was committed to the free exchange  of knowledge. Web.py is in the public domain and is included as part of the OSPi distribution.  
 [web.py](http://webpy.org/)
 
 ## JavaScript and jQuery
@@ -51,11 +51,11 @@ Has features especially useful when developing for the Raspi. The professional e
 Firefox and Chrome both have good integrated development tools.  
 In Chrome, click **Customize and control Google Chrome (The button with three horizontal bars to the right of the address bar) > More tools > Developer tools**
 In Firefox, click **Tools > Web Developer**  
-Mozilla also ofers a special developer version of Firefox:  
+Mozilla also offers a special developer version of Firefox:  
 [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/)
 
 ###HTML
-- WYSIWIG HTML editor:  
+- WYSIWYG HTML editor:  
 [BlueGriffon](http://bluegriffon.org/)
 
 ###Windows Utilities
