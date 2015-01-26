@@ -24,7 +24,7 @@ The Python web framework that the OSPi integrated UI is built on. It was started
 - JavaScript tutorials and reference:  
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)  
 - W3Schools, An excellent resource for web technology:  
-[JavaScript Tutorials](http://www.w3schools.com/js/default.asp)
+[JavaScript Tutorials](http://www.w3schools.com/js/default.asp)  
 [JQuery Turorials](http://www.w3schools.com/jquery/default.asp)
 - jQuery learning center:  
 [How jQuery Works](http://learn.jquery.com/about-jquery/how-jquery-works/)  
