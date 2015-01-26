@@ -20,7 +20,7 @@ A good way to search is to start your search term with the language you have a q
 The Python web framework that the OSPi integrated UI is built on. It was started by [Arron Swartz](http://en.wikipedia.org/wiki/Aaron_Swartz) who was committed to the free exchange  of knowledge. Web.py is in the public domain and is included as part of the OSPi distribution.  
 [web.py](http://webpy.org/)
 
-## JavaScript and jQuery
+##JavaScript and jQuery
 - JavaScript tutorials and reference:  
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)  
 - W3Schools, An excellent resource for web technology:  
@@ -28,13 +28,15 @@ The Python web framework that the OSPi integrated UI is built on. It was started
 [JQuery Turorials](http://www.w3schools.com/jquery/default.asp)
 - jQuery learning center:  
 [How jQuery Works](http://learn.jquery.com/about-jquery/how-jquery-works/)  
-## HTML
+
+##HTML
 - Easy tutorials:  
 [W3Schools](http://www.w3schools.com/htmL/)  
 - Tutorials and Reference:  
 [Mozilla Developer Network](http://learn.jquery.com/about-jquery/how-jquery-works/)  
-## Development Tools
-### Python
+
+##Development Tools
+###Python
 - idle:  
 The basic cross platform Python IDE included with Python.
 - Eclipse with Pydev:  
