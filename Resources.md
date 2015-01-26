@@ -51,7 +51,7 @@ Has features especially useful when developing for the Raspi. The professional e
 ###JavaScript
 - Browser integrated tools:  
 Firefox and Chrome both have good integrated development tools.  
-In Chrome, click **Customize and control Google Chrome (The button with three horizontal bars to the right of the address bar) > More tools > Developer tools**
+In Chrome, click **Customize and control Google Chrome (The button with three horizontal bars to the right of the address bar) > More tools > Developer tools**  
 In Firefox, click **Tools > Web Developer**  
 Mozilla also offers a special developer version of Firefox:  
 [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/)
