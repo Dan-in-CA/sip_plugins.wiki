@@ -10,7 +10,7 @@ These are some resources that have been found useful during development of the O
 [Python Module of the Week](http://pymotw.com/2/index.html)
 - Coding style:  
 [Code like a Pythonista](http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html)
-- Official Python documentation
+- Official Python documentation  
 [Python 2.7.9 documentation](https://docs.python.org/2/)
 - How do I...  
 Google of course!  
