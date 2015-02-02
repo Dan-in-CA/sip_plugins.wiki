@@ -1,6 +1,6 @@
 # Welcome to the OSPi plugins wiki!
 
-This is the main documentation resource for writing and using plugins for the OpenSprinkler Pi (OSPi) software package. A highly customizable open source DIY irrigation/sprinkler controller based on Raspberry Pi. It features a web based UI which can be set up for remote access.
+This is the main documentation resource for writing and using plugins for the OpenSprinkler Pi (OSPi) software package. A highly customizable open source DIY irrigation/sprinkler control program based on Raspberry Pi. It features a web based UI which can be set up for remote access.
 
 For more information about the project, please visit the [online forum](https://opensprinkler.com/forums/forum/opensprinkler-pi-ospi/). 
 
