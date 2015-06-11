@@ -6,4 +6,4 @@ to obtain a free copy of the SIP software, visit the [SIP repository](https://gi
 
 This repository holds a growing collection of useful plugins created by the user community. They add such features as weather based control, IOT connectivity, and much more.
 
-### [Writing Your Own Plugin](https://github.com/Dan-in-CA/sip_plugins/wiki/Introduction)
+### [Writing Your Own Plugin](https://github.com/Dan-in-CA/ospi_plugins/wiki/Introduction)
