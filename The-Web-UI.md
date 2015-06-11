@@ -1,5 +1,5 @@
 # The integrated web interface
-OSPi uses web page technology to provide its user interface (UI). The UI is built with [**web.py**](http://webpy.org/), one of many Python web frameworks. Web.py acts as a communication bridge between Python program code and the web pages that make up the interface.
+SIP uses web page technology to provide its user interface (UI). The UI is built with [**web.py**](http://webpy.org/), one of many Python web frameworks. Web.py acts as a communication bridge between Python program code and the web pages that make up the interface.
 
 ## Components of the UI
 
@@ -20,7 +20,7 @@ urls.extend([
    
     ])
 ```
-Notice that the second part always starts with **"plugins."**. Paths in ospi are relative to the OSPi directory and all plugins are located in the "plugins" sub-directory. Also important is the comma after all but the last entry in the list. **If you miss a comma you will get an error!**
+Notice that the second part always starts with **"plugins."**. Paths in sip are relative to the SIP directory and all plugins are located in the "plugins" sub-directory. Also important is the comma after all but the last entry in the list. **If you miss a comma you will get an error!**
 
 The first url points to a class that will launch a "settings" UI page, while the second one points to a class that will save user input to a file.
 
@@ -102,7 +102,7 @@ Notice the comment on the second line in the example above.
 
 [jQuery](http://learn.jquery.com/about-jquery/how-jquery-works/) is a cross-platform JavaScript library designed to simplify the client-side scripting of HTML. It is versitile and compact.
 
-The **$** symbol is also used as shorthand for **jQuery statements**. To avoid conflicts, an early decision was made to use the long form (**jQuery**) at the beginning of jQuery statements in the OSPi project.
+The **$** symbol is also used as shorthand for **jQuery statements**. To avoid conflicts, an early decision was made to use the long form (**jQuery**) at the beginning of jQuery statements in the SIP project.
 
 **HTML:**
 Everyone in probably familiar with HTML markup. It can be easily recognized by the angle brackets (<>) enclosing tag names and attributes:
@@ -122,14 +122,12 @@ And of course:
 You may have noticed the `$_('Submit')` and `$_('Cancel')` markup in the first HTML example. 
 If you thought the leading $ symbol indicates Python code embedded in the HTML, you are right! 
 
-Those are actually instances of a Python function named **"_()"**. It comes from the **gettext** module of the Python standard library and is used to enable translation of the text on the UI pages into different languages. The English text inside the parens can be replaced with text of another language when the ospi program is running.
+Those are actually instances of a Python function named **"_()"**. It comes from the **gettext** module of the Python standard library and is used to enable translation of the text on the UI pages into different languages. The English text inside the parens can be replaced with text of another language when the SIP program is running.
 
 #Documentation files
 You can include documentation for your plugin as a regular HTML file(s). They are kept in the **static/docs/plugins** directory. See the **proto plugin** and **proto-docs.html** in the directory indicated for an example.
 #webpages.py
-This file in the main OSPi directory contains the classes pointed to by most of the URLs in core program.
+This file in the main SIP directory contains the classes pointed to by most of the URLs in core program.
 #base.html
 **base.html** in the **templates** directory provides page elements that are common to most of the other UI pages such as the clock, menu bar, and footer.
-
-
 

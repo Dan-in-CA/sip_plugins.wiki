@@ -1,5 +1,5 @@
 #Resources
-These are some resources that have been found useful during development of the OSPi project.
+These are some resources that have been found useful during development of the SIP project.
 --------
 ##Python Language
 - Easy introductory tutorials:
@@ -17,7 +17,7 @@ Google of course!
 A good way to search is to start your search term with the language you have a question about followed by what you want to accomplish. For example `Python add to dictionary`. Look for recent posts in StackOveflow for some good advice.
 
 ##Web.py
-The Python web framework that the OSPi integrated UI is built on. It was started by [Arron Swartz](http://en.wikipedia.org/wiki/Aaron_Swartz) who was committed to the free exchange  of knowledge. Web.py is in the public domain and is included as part of the OSPi distribution.  
+The Python web framework that the SIP integrated UI is built on. It was started by [Arron Swartz](http://en.wikipedia.org/wiki/Aaron_Swartz) who was committed to the free exchange  of knowledge. Web.py is in the public domain and is included as part of the SIP distribution.  
 [web.py](http://webpy.org/)
 
 ##JavaScript and jQuery
@@ -45,7 +45,7 @@ Not the easiest to set up but a good working environment.
 - Wikipedia's list of Python IDEs:  
 [Wikipedia](http://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)  
 - PyCharm:  
-Has features especially useful when developing for the Raspi. The professional edition is currently being used for OSPi development.  
+Has features especially useful when developing for the Raspi. The professional edition is currently being used for SIP development.  
 [PyCharm overview](https://www.jetbrains.com/pycharm/)
 
 ###JavaScript
