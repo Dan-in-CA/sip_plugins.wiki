@@ -1,0 +1,1 @@
+I'm not really sure how to be handling when a plugin is disabled. My plugin spawns a separate thread, so I need to be signaled when the plugin should be shut down so I can exit my thread. How should I be handling that? Is that in a value changed signal?
