@@ -20,7 +20,7 @@ You will need to decide how the plugin will interact with the core program. The 
 
 
 ####What you will need
-- Code editor (See the resources page)
+- Code editor (See the [resources page](https://github.com/Dan-in-CA/sip_plugins/wiki/Resources))
 - Working SIP installation
 - Copy of the Proto plugin
 - Internet connection
