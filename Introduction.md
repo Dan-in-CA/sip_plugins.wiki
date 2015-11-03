@@ -19,6 +19,6 @@ A plugin is basically a python program file that can interact with, or run in pa
 - A configuration file for storing settings persistently (json file)
 - A "manifest" file which lists each file of the plugin along with a destination path for installation and brief description of the plugin.
 
-### Next > Getting started
+### Next > [Getting started](https://github.com/Dan-in-CA/sip_plugins/wiki/Getting-started)
 
 
