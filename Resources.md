@@ -1,4 +1,5 @@
 #Resources
+####To ask questions and learn more about SIP and plugins please visit the **[SIP Forum](http://nosack.com/sipforum/index.php)**.
 These are some resources that have been found useful during development of the SIP project.
 --------
 ##Python Language
