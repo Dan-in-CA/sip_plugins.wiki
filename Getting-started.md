@@ -42,8 +42,8 @@ An optional file used for persistant storage of plugin settings. It is created b
 The first two files are the core of the plugin. Proto.py is the only one required to make a working plugin.
 
 ### Creating a new plugin from proto
-Start your new plugin by copying the proto files and giving them a new name. For example useing the command line from the pi home directory:
-`sudo cp SIP/plugins/proto.py SIP/plugins/my_plugin.py`
+Start your new plugin by copying the proto files and giving them a new name. For example useing the command line from the pi home directory:  
+`sudo cp SIP/plugins/proto.py SIP/plugins/my_plugin.py`  
 `sudo cp SIP/templates/proto.html SIP/templates/my_plugin.html`
 
 Repeat this procedure for the other proto files you will be using.
@@ -53,11 +53,12 @@ This will create a new plugin. In SIP open **Plugins > Manage Plugins** and you 
 #### Adding your new plugin to the Plugins menu
 Edit **my_plugin.py** and make the following changes:
 1. on lines **12** and **13** replace each ocurrence of "proto" with the name of your new plugin.
-e.g.
-`'/proto-sp', 'plugins.proto.settings',` is changed to `'/my_plugin-sp', 'plugins.my_plugin.settings',`
-`'/proto-save', 'plugins.proto.save_settings'` is changed to `'/my_plugin-save', 'plugins.my_plugin.save_settings'`
+e.g.  
+`'/proto-sp', 'plugins.proto.settings',` is changed to `'/my_plugin-sp', 'plugins.my_plugin.settings',`  
+`'/proto-save', 'plugins.proto.save_settings'` is changed to `'/my_plugin-save', 'plugins.my_plugin.save_settings'`  
 
-2. On line **18** change `gv.plugin_menu.append(['Proto Plugin', '/proto-sp'])` to `gv.plugin_menu.append(['My Plugin', '/my_plugin-sp'])`
+2. On line **18** change  
+`gv.plugin_menu.append(['Proto Plugin', '/proto-sp'])` to `gv.plugin_menu.append(['My Plugin', '/my_plugin-sp'])`
 3. On lines **35** and **39** replace proto with **my_plugin**.
 
 4. Restart SIP.
@@ -68,11 +69,11 @@ From the command line use `sudo service sip restart` or from the SIP menu **Opti
 6. Read through the code in the HTML file and look for comments that begin with *Edit* and make changes appropriate to your new plugin.
 
 #### Testing your new plugin
-If you have SIP set up to auto-start when the Pi boots up, stop it running with the command:
-`sudo service sip stop`
-Then start the program manually from the SIP directory with:
-`cd SIP`
-`sudo python sip.py`
+If you have SIP set up to auto-start when the Pi boots up, stop it running with the command:  
+`sudo service sip stop`  
+Then start the program manually from the SIP directory with:  
+`cd SIP`  
+`sudo python sip.py`  
 You will now be able to see messages from the program that can help you debug any problems.
 
 #### Next steps
