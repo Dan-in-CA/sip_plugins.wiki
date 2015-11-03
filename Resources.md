@@ -41,11 +41,11 @@ The Python web framework that the SIP integrated UI is built on. It was started 
 The basic cross platform Python IDE included with Python.
 - Eclipse with Pydev:  
 [EclipsePythonIntegration](https://wiki.python.org/moin/EclipsePythonIntegration)  
-Not the easiest to set up but a good working environment.
+Not the easiest to set up but a good working environment. Eclipse with the Remote System Explorer plugin is currently being used to develop SIP. It allows direct editing of files on the Pi.
 - Wikipedia's list of Python IDEs:  
 [Wikipedia](http://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)  
 - PyCharm:  
-Has features especially useful when developing for the Raspi. The professional edition is currently being used for SIP development.  
+Has features especially useful when developing for the Raspi.  
 [PyCharm overview](https://www.jetbrains.com/pycharm/)
 
 ###JavaScript
