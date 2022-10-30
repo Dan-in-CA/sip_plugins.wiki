@@ -129,7 +129,7 @@ Replace \<name\> with the name of the variable you want to change. The **"bit"**
 **Start a run once program.**  
 **{"ro":[[2, 5], [3,10], [5,5]], "preempt":1}**  
 or  
-**{"run once":[[2, 5], [3,5], [5,5]], "preempt":1}**    
+**{"run once":\[[2, 5], [3,5], [5,5]\], "preempt":1}**    
 The required name can be **"ro"** or **"run once"**. Either will work.  
 The **value** (required) is an array of 2 element sub-arrays (note the double **[[** and **]]** at the start and end). Each 2 element inner array contains a station number and the time in seconds for it to run.  
 In the example shown above the first inner array **[2,10]** has station 2 running for 10 seconds  
