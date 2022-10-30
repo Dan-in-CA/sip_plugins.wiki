@@ -127,9 +127,9 @@ The SIP Settings Dictionaary includes a few variables that store boolean values 
 Replace \<name\> with the name of the variable you want to change. The **"bit"** pair has a value that is a JSON dictionary containing **name-value** pairs where the **name** is a station number in double quotes and the **value** is **1** to enable the setting or **0** to disable. 
 
 **Start a run once program.**  
-**{"ro":`[[2, 5], [3,10], [5,5]]`, "preempt":1}**  
+**{"ro":[[2, 5], [3,10], [5,5]], "preempt":1}**  
 or  
-**{"run once":'[[2, 5], [3,5], [5,5]]', "preempt":1}**    
+**{"run once":[[2, 5], [3,5], [5,5]], "preempt":1}**    
 The required name can be **"ro"** or **"run once"**. Either will work.  
 The **value** (required) is an array of 2 element sub-arrays (note the double **[[** and **]]** at the start and end). Each 2 element inner array contains a station number and the time in seconds for it to run.  
 In the example shown above the first inner array **[2,10]** has station 2 running for 10 seconds  
