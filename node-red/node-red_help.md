@@ -82,9 +82,9 @@ or
 See the **[gv_reference.txt](https://github.com/Dan-in-CA/SIP/blob/P3-only/gv_reference.txt)** file in the SIP folder for a list that describes each of the sd and gv settings.  
 Replace **"\<name\>"** with the name of the setting to be changed.  
 **"val"** (required) is the new value the setting should have. It can be a number, a string in double quotes, an array in square brakets, or a JSON object in curly braces depending on the type of value to be changed. **Boolean values** should be **1** for **true** or **0** for **false**.  
-**"save"** (optioinal) controls if the **"sd"** setting will be saved to a file (**settings.json**) in the SIP/data folder.  
+**"save"** (optioinal) controls if the **"sd"** setting will be saved to a file (**sd.json**) in the SIP/data folder.  
 If "save" is **0** (default) or if "save" is not used, the setting will only be changed in memory and will not survive a software re-start or system reboot.  
-If "save is **1** the **"sd"** setting will persist in the file.  
+If "save is **1**, the **"sd"** setting will persist in the file.  
 **"gv"** values are not saved to a file.
 
 **Turn one or more stations on or off:**  
@@ -118,7 +118,7 @@ Index numbers are counted starting from 0.
 
 **Turn "sd" bits on or off in a byte (bit flags)**  
 **{"sd":"\<name\>", "bit":{"1":1, "2":0, "3":1}}**  
-The SIP Settings Dictionaary includes a few variables that store boolean values as bits in a byte (bit flags.). These are settings on the stations page that have check boxes as input. They are listed in GV_reterence.txt as: 
+The SIP Settings Dictionaary includes a few variables that store boolean values as bits in a byte (bit flags.). These are settings on the stations page that have check boxes as input. They are listed in gv_reterence.txt as: 
 - ir (ignore rain)
 - iw (ignore plugin adjustments and water level)
 - mo (activate master)
@@ -127,9 +127,9 @@ The SIP Settings Dictionaary includes a few variables that store boolean values 
 Replace \<name\> with the name of the variable you want to change. The **"bit"** pair has a value that is a JSON dictionary containing **name-value** pairs where the **name** is a station number in double quotes and the **value** is **1** to enable the setting or **0** to disable. 
 
 **Start a run once program.**  
-**{"ro":[[2, 5], [3,10], [5,5]], "preempt":1}**  
+**{"ro":`[[2, 10], [3,10], [5,5]]`, "preempt":1}**  
 or  
-**{"run once":[[2, 5], [3,5], [5,5]], "preempt":1}**    
+**{"run once":`[[2, 10], [3,5], [5,5]]`, "preempt":1}**    
 The required name can be **"ro"** or **"run once"**. Either will work.  
 The **value** (required) is an array of 2 element sub-arrays (note the double **[[** and **]]** at the start and end). Each 2 element inner array contains a station number and the time in seconds for it to run.  
 In the example shown above the first inner array **[2,10]** has station 2 running for 10 seconds  
