@@ -1,3 +1,4 @@
+<base target="_blank">
 # Documentation for the SIP Node-RED extension  
 The node-red extension is designed to integrate node red with SIP so that node-red flows can get (read) and set (write) SIP variables.
 You can see a full list of accessible variables in the **[gv_reference.txt](https://github.com/Dan-in-CA/SIP/blob/P3-only/gv_reference.txt)** file with a description of each variable.  
